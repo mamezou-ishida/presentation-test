@@ -1,0 +1,13 @@
+flowchart LR
+  A(["スプリント開始"]) --> B["スプリント\nプランニング"]
+  B --> C["開発\nデイリースクラム × 10"]
+  C --> D["スプリント\nレビュー"]
+  D --> E["レトロスペク\nティブ"]
+  E --> F(["次のスプリントへ"])
+  F -->|"2週間後"| B
+  style A fill:#4b2b82,color:#fff
+  style F fill:#4b2b82,color:#fff
+  style B fill:#6e40c9,color:#fff
+  style C fill:#8957e5,color:#fff
+  style D fill:#6e40c9,color:#fff
+  style E fill:#6e40c9,color:#fff

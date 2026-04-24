@@ -1,0 +1,13 @@
+flowchart LR
+  PO["プロダクトオーナー"] -->|"優先順位付け"| PBL["プロダクトバックログ"]
+  PBL -->|"選択"| SBL["スプリントバックログ"]
+  SBL -->|"構築"| INC["インクリメント"]
+  DEV["開発者"] -->|"管理"| SBL
+  SM["スクラムマスター"] -.->|"支援"| PO
+  SM -.->|"支援"| DEV
+  style PO fill:#4b2b82,color:#fff
+  style SM fill:#6e40c9,color:#fff
+  style DEV fill:#8957e5,color:#fff
+  style PBL fill:#EDE1F8,color:#24292e,stroke:#8957e5
+  style SBL fill:#EDE1F8,color:#24292e,stroke:#8957e5
+  style INC fill:#c9b8f0,color:#24292e,stroke:#6e40c9
